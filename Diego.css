@@ -1,0 +1,77 @@
+html {
+  background: url("night.gif") no-repeat center center fixed;
+  background-size: cover;
+
+}
+* {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+}
+nav {
+	background-color: #FFFFFF;
+	padding: 20px;
+	text-align: center;
+	width: 100%;
+	position: fixed;
+	top: 0px;
+	border-bottom: solid thin black;
+	font-size: 30px;
+}
+
+nav ul li {
+	display: inline;
+	margin: 0px 10px 0px 10px
+}
+body {
+	line-height: 175%;
+	font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+	text-align: justify;
+}
+
+p {
+	color: #000000;
+	line-height: 175%;
+	font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+	text-align: justify;
+	font-size: 25px;
+}
+h1{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 300%;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+h2 {
+	font-size: 40px;
+	color: black;
+	margin-bottom: 40px;
+	margin-top: 40px;
+	font-weight: bold;
+}
+h3 {
+	font-size: 30px;
+	color: #000000;
+	margin-bottom: 40px;
+	margin-top: 40px;
+	font-weight: bold;
+}
+h4 {
+	font-size: 20px;
+	color: #666666;
+	margin-bottom: 40px;
+	margin-top: 40px;
+	font-weight: bold;
+}
+.container {
+  max-width: 1000px;      /* controls width of main content */
+  background-color: #fff;
+  margin: 120px auto;     /* centers horizontally */
+  padding: 40px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  border-radius: 8px;
+}
